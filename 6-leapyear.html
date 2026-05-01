@@ -1,0 +1,27 @@
+
+<script>
+function display()
+{
+
+let year=document.getElementById("year").value;
+if(year%4==0)
+{
+document.getElementById("result").innerHTML="this is leap year"; 
+}
+else 
+{
+
+document.getElementById("result").innerHTML="this is not leap year";
+}
+}
+</script>
+<center style="margin-top: 5%;">
+<h3>Check year is leap year or not</h3>
+<form>
+<input type="text" id="year" placeholder="Enter a year *" required />
+<br>
+<br>
+<button type="button" onclick="display()">Click here</button>
+</form>
+<p id="result"></p>    
+</center>

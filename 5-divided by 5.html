@@ -1,0 +1,27 @@
+
+<script>
+function display()
+{
+
+let number=document.getElementById("number").value;
+if(number%5==0)
+{
+document.getElementById("result").innerHTML="Number is divisible by 5"; 
+}
+else 
+{
+
+document.getElementById("result").innerHTML="Number is not divisible by 5";
+}
+}
+</script>
+<center style="margin-top: 5%;">
+<h3>Check number id divisible by 5</h3>
+<form>
+<input type="text" id="number" placeholder="Enter a Numbers *" required />
+<br>
+<br>
+<button type="button" onclick="display()">Click here</button>
+</form>
+<p id="result"></p>    
+</center>

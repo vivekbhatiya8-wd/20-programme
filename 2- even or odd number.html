@@ -1,0 +1,33 @@
+<style>
+    center{
+        margin-top: 6%;
+        
+    }
+</style>
+
+<script>
+function display()
+{
+
+let number=document.getElementById("number").value;
+if(number%2==0)
+{
+document.getElementById("result").innerHTML="Number is even"; 
+}
+else 
+{
+
+document.getElementById("result").innerHTML="Number is odd";
+}
+}
+</script>
+<center>
+<h3>Check odd or even</h3>
+<form>
+<input type="text" id="number" placeholder="Enter a Numbers *" required />
+<br>
+<br>
+<button type="button" onclick="display()">Click here</button>
+</form>
+<p id="result"></p>    
+</center>
